@@ -1,0 +1,590 @@
+{
+  "experiments": [
+    {
+      "problem_name": "Assignment_5x5",
+      "problem_size": 5,
+      "status": "Optimal",
+      "optimal_value": 74.0,
+      "execution_time": 0.018788576126098633,
+      "assignments": [
+        {
+          "task": 0,
+          "resource": 2,
+          "cost": 15.0
+        },
+        {
+          "task": 1,
+          "resource": 0,
+          "cost": 21.0
+        },
+        {
+          "task": 2,
+          "resource": 3,
+          "cost": 3.0
+        },
+        {
+          "task": 3,
+          "resource": 1,
+          "cost": 2.0
+        },
+        {
+          "task": 4,
+          "resource": 4,
+          "cost": 33.0
+        }
+      ],
+      "num_assignments": 5
+    },
+    {
+      "problem_name": "Assignment_10x10",
+      "problem_size": 10,
+      "status": "Optimal",
+      "optimal_value": 134.0,
+      "execution_time": 0.04120278358459473,
+      "assignments": [
+        {
+          "task": 0,
+          "resource": 5,
+          "cost": 21.0
+        },
+        {
+          "task": 1,
+          "resource": 3,
+          "cost": 3.0
+        },
+        {
+          "task": 2,
+          "resource": 0,
+          "cost": 2.0
+        },
+        {
+          "task": 3,
+          "resource": 6,
+          "cost": 15.0
+        },
+        {
+          "task": 4,
+          "resource": 7,
+          "cost": 21.0
+        },
+        {
+          "task": 5,
+          "resource": 8,
+          "cost": 2.0
+        },
+        {
+          "task": 6,
+          "resource": 4,
+          "cost": 8.0
+        },
+        {
+          "task": 7,
+          "resource": 1,
+          "cost": 4.0
+        },
+        {
+          "task": 8,
+          "resource": 2,
+          "cost": 34.0
+        },
+        {
+          "task": 9,
+          "resource": 9,
+          "cost": 24.0
+        }
+      ],
+      "num_assignments": 10
+    },
+    {
+      "problem_name": "Assignment_15x15",
+      "problem_size": 15,
+      "status": "Optimal",
+      "optimal_value": 87.0,
+      "execution_time": 0.0458676815032959,
+      "assignments": [
+        {
+          "task": 0,
+          "resource": 13,
+          "cost": 3.0
+        },
+        {
+          "task": 1,
+          "resource": 5,
+          "cost": 2.0
+        },
+        {
+          "task": 2,
+          "resource": 14,
+          "cost": 3.0
+        },
+        {
+          "task": 3,
+          "resource": 6,
+          "cost": 4.0
+        },
+        {
+          "task": 4,
+          "resource": 11,
+          "cost": 4.0
+        },
+        {
+          "task": 5,
+          "resource": 0,
+          "cost": 4.0
+        },
+        {
+          "task": 6,
+          "resource": 9,
+          "cost": 24.0
+        },
+        {
+          "task": 7,
+          "resource": 7,
+          "cost": 1.0
+        },
+        {
+          "task": 8,
+          "resource": 2,
+          "cost": 5.0
+        },
+        {
+          "task": 9,
+          "resource": 10,
+          "cost": 3.0
+        },
+        {
+          "task": 10,
+          "resource": 3,
+          "cost": 15.0
+        },
+        {
+          "task": 11,
+          "resource": 4,
+          "cost": 13.0
+        },
+        {
+          "task": 12,
+          "resource": 12,
+          "cost": 1.0
+        },
+        {
+          "task": 13,
+          "resource": 1,
+          "cost": 3.0
+        },
+        {
+          "task": 14,
+          "resource": 8,
+          "cost": 2.0
+        }
+      ],
+      "num_assignments": 15
+    },
+    {
+      "problem_name": "Assignment_20x20",
+      "problem_size": 20,
+      "status": "Optimal",
+      "optimal_value": 118.0,
+      "execution_time": 0.05335116386413574,
+      "assignments": [
+        {
+          "task": 0,
+          "resource": 13,
+          "cost": 3.0
+        },
+        {
+          "task": 1,
+          "resource": 0,
+          "cost": 2.0
+        },
+        {
+          "task": 2,
+          "resource": 4,
+          "cost": 3.0
+        },
+        {
+          "task": 3,
+          "resource": 11,
+          "cost": 4.0
+        },
+        {
+          "task": 4,
+          "resource": 9,
+          "cost": 15.0
+        },
+        {
+          "task": 5,
+          "resource": 12,
+          "cost": 1.0
+        },
+        {
+          "task": 6,
+          "resource": 5,
+          "cost": 7.0
+        },
+        {
+          "task": 7,
+          "resource": 6,
+          "cost": 1.0
+        },
+        {
+          "task": 8,
+          "resource": 2,
+          "cost": 4.0
+        },
+        {
+          "task": 9,
+          "resource": 16,
+          "cost": 3.0
+        },
+        {
+          "task": 10,
+          "resource": 19,
+          "cost": 3.0
+        },
+        {
+          "task": 11,
+          "resource": 3,
+          "cost": 2.0
+        },
+        {
+          "task": 12,
+          "resource": 18,
+          "cost": 3.0
+        },
+        {
+          "task": 13,
+          "resource": 15,
+          "cost": 11.0
+        },
+        {
+          "task": 14,
+          "resource": 10,
+          "cost": 1.0
+        },
+        {
+          "task": 15,
+          "resource": 17,
+          "cost": 18.0
+        },
+        {
+          "task": 16,
+          "resource": 14,
+          "cost": 7.0
+        },
+        {
+          "task": 17,
+          "resource": 7,
+          "cost": 8.0
+        },
+        {
+          "task": 18,
+          "resource": 1,
+          "cost": 4.0
+        },
+        {
+          "task": 19,
+          "resource": 8,
+          "cost": 18.0
+        }
+      ],
+      "num_assignments": 20
+    },
+    {
+      "problem_name": "Assignment_25x25",
+      "problem_size": 25,
+      "status": "Optimal",
+      "optimal_value": 131.0,
+      "execution_time": 0.058502912521362305,
+      "assignments": [
+        {
+          "task": 0,
+          "resource": 20,
+          "cost": 2.0
+        },
+        {
+          "task": 1,
+          "resource": 19,
+          "cost": 3.0
+        },
+        {
+          "task": 2,
+          "resource": 8,
+          "cost": 2.0
+        },
+        {
+          "task": 3,
+          "resource": 0,
+          "cost": 4.0
+        },
+        {
+          "task": 4,
+          "resource": 22,
+          "cost": 5.0
+        },
+        {
+          "task": 5,
+          "resource": 21,
+          "cost": 1.0
+        },
+        {
+          "task": 6,
+          "resource": 12,
+          "cost": 4.0
+        },
+        {
+          "task": 7,
+          "resource": 17,
+          "cost": 1.0
+        },
+        {
+          "task": 8,
+          "resource": 23,
+          "cost": 2.0
+        },
+        {
+          "task": 9,
+          "resource": 7,
+          "cost": 2.0
+        },
+        {
+          "task": 10,
+          "resource": 24,
+          "cost": 1.0
+        },
+        {
+          "task": 11,
+          "resource": 14,
+          "cost": 2.0
+        },
+        {
+          "task": 12,
+          "resource": 1,
+          "cost": 3.0
+        },
+        {
+          "task": 13,
+          "resource": 9,
+          "cost": 7.0
+        },
+        {
+          "task": 14,
+          "resource": 11,
+          "cost": 4.0
+        },
+        {
+          "task": 15,
+          "resource": 13,
+          "cost": 18.0
+        },
+        {
+          "task": 16,
+          "resource": 6,
+          "cost": 9.0
+        },
+        {
+          "task": 17,
+          "resource": 2,
+          "cost": 14.0
+        },
+        {
+          "task": 18,
+          "resource": 5,
+          "cost": 8.0
+        },
+        {
+          "task": 19,
+          "resource": 16,
+          "cost": 1.0
+        },
+        {
+          "task": 20,
+          "resource": 15,
+          "cost": 16.0
+        },
+        {
+          "task": 21,
+          "resource": 10,
+          "cost": 1.0
+        },
+        {
+          "task": 22,
+          "resource": 18,
+          "cost": 2.0
+        },
+        {
+          "task": 23,
+          "resource": 4,
+          "cost": 7.0
+        },
+        {
+          "task": 24,
+          "resource": 3,
+          "cost": 12.0
+        }
+      ],
+      "num_assignments": 25
+    },
+    {
+      "problem_name": "Assignment_30x30",
+      "problem_size": 30,
+      "status": "Optimal",
+      "optimal_value": 133.0,
+      "execution_time": 0.07379293441772461,
+      "assignments": [
+        {
+          "task": 0,
+          "resource": 16,
+          "cost": 2.0
+        },
+        {
+          "task": 1,
+          "resource": 21,
+          "cost": 4.0
+        },
+        {
+          "task": 2,
+          "resource": 13,
+          "cost": 6.0
+        },
+        {
+          "task": 3,
+          "resource": 23,
+          "cost": 8.0
+        },
+        {
+          "task": 4,
+          "resource": 2,
+          "cost": 5.0
+        },
+        {
+          "task": 5,
+          "resource": 12,
+          "cost": 4.0
+        },
+        {
+          "task": 6,
+          "resource": 0,
+          "cost": 6.0
+        },
+        {
+          "task": 7,
+          "resource": 22,
+          "cost": 2.0
+        },
+        {
+          "task": 8,
+          "resource": 18,
+          "cost": 3.0
+        },
+        {
+          "task": 9,
+          "resource": 19,
+          "cost": 2.0
+        },
+        {
+          "task": 10,
+          "resource": 1,
+          "cost": 3.0
+        },
+        {
+          "task": 11,
+          "resource": 4,
+          "cost": 7.0
+        },
+        {
+          "task": 12,
+          "resource": 11,
+          "cost": 6.0
+        },
+        {
+          "task": 13,
+          "resource": 29,
+          "cost": 7.0
+        },
+        {
+          "task": 14,
+          "resource": 5,
+          "cost": 8.0
+        },
+        {
+          "task": 15,
+          "resource": 8,
+          "cost": 5.0
+        },
+        {
+          "task": 16,
+          "resource": 6,
+          "cost": 1.0
+        },
+        {
+          "task": 17,
+          "resource": 25,
+          "cost": 1.0
+        },
+        {
+          "task": 18,
+          "resource": 28,
+          "cost": 2.0
+        },
+        {
+          "task": 19,
+          "resource": 9,
+          "cost": 7.0
+        },
+        {
+          "task": 20,
+          "resource": 24,
+          "cost": 9.0
+        },
+        {
+          "task": 21,
+          "resource": 27,
+          "cost": 9.0
+        },
+        {
+          "task": 22,
+          "resource": 10,
+          "cost": 5.0
+        },
+        {
+          "task": 23,
+          "resource": 15,
+          "cost": 1.0
+        },
+        {
+          "task": 24,
+          "resource": 20,
+          "cost": 3.0
+        },
+        {
+          "task": 25,
+          "resource": 7,
+          "cost": 8.0
+        },
+        {
+          "task": 26,
+          "resource": 26,
+          "cost": 1.0
+        },
+        {
+          "task": 27,
+          "resource": 17,
+          "cost": 1.0
+        },
+        {
+          "task": 28,
+          "resource": 3,
+          "cost": 3.0
+        },
+        {
+          "task": 29,
+          "resource": 14,
+          "cost": 4.0
+        }
+      ],
+      "num_assignments": 30
+    }
+  ],
+  "timestamp": "2025-11-29 12:10:28"
+}

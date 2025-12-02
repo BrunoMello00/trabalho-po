@@ -1,0 +1,20 @@
+# Requirements for Assignment Problem Implementation
+
+# Linear Programming Solver
+pulp==2.7.0
+
+# Numerical Computing
+numpy==1.24.3
+pandas==2.0.3
+
+# Visualization (optional)
+matplotlib==3.7.2
+seaborn==0.12.2
+
+# Alternative Solvers (optional)
+# ortools==9.7.2996
+# gurobipy==10.0.3
+
+# Documentation and Reporting
+jupyter==1.0.0
+nbconvert==7.7.3
